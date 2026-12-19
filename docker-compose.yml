@@ -1,0 +1,49 @@
+# One command:  docker compose up --build      then open http://localhost:8080
+# With IBM Granite via Ollama:
+#   LLM_BACKEND=ollama docker compose --profile granite up --build
+#   docker compose exec ollama ollama pull granite3.3:8b
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+      args:
+        INSTALL_ML: ${INSTALL_ML:-true}
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      LLM_BACKEND: ${LLM_BACKEND:-rules}
+      LLM_MODEL: ${LLM_MODEL:-granite3.3:8b}
+      OLLAMA_URL: ${OLLAMA_URL:-http://ollama:11434}
+      EMBED_BACKEND: ${EMBED_BACKEND:-sentence_transformers}
+      CORS_ORIGINS: http://localhost:8080
+    volumes:
+      - privacylens-data:/var/lib/privacylens   # SQLite database, Chroma vector store, model cache
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 90s
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "8080:80"
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["granite"]
+    volumes:
+      - ollama-models:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  privacylens-data:
+  ollama-models:

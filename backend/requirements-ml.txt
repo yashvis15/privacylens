@@ -1,2 +1,4 @@
-# Embedding model (IBM Granite embeddings via sentence-transformers)
+# Heavier ML packages: IBM Docling (document parsing) and sentence-transformers (IBM Granite embeddings).
+# The app falls back to pypdf/python-docx and hash embeddings if these are missing.
+docling>=2.0
 sentence-transformers>=3.0

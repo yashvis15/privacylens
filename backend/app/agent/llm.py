@@ -65,7 +65,10 @@ class RulesBackend(LLMBackend):
         req_text = req["text"][0].lower() + req["text"][1:]
         explanation = {
             "met": f"A sentence in the document matches what this requirement asks for: it {req_text.rstrip('.')}.",
-            "partially_met": "The document mentions this topic, but the matching wording is general and may not fully satisfy the requirement.",
+            "partially_met": (
+                "The document mentions this topic, but the matching wording is general "
+                "and may not fully satisfy the requirement."
+            ),
             "missing": "No passage in the document appears to address this requirement.",
         }[status]
         fix = "" if status == "met" else f"Add clear wording that {req_text}"

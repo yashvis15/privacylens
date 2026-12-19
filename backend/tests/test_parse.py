@@ -1,9 +1,14 @@
 import io
 
 import pytest
-
 from app.ingest.parse import (
-    ParseError, blocks_to_sections, clean_text, looks_like_heading, parse_bytes, parse_text, remove_repeated_lines,
+    ParseError,
+    blocks_to_sections,
+    clean_text,
+    looks_like_heading,
+    parse_bytes,
+    parse_text,
+    remove_repeated_lines,
 )
 
 

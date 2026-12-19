@@ -1,0 +1,61 @@
+# Pocketlist Privacy Notice
+
+## Hi there
+
+Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026.
+
+## Who Is Responsible
+
+Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario.
+
+## What We Collect
+
+We collect some account and usage data.
+
+## Cookies
+
+Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings.
+
+## How We Use It
+
+We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account.
+
+## Your Consent
+
+By using Pocketlist you agree to this notice.
+
+You can unsubscribe from our emails at any time.
+
+Pocketlist is not intended for children under 13, and we do not knowingly collect their information.
+
+## Who We Share It With
+
+We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers.
+
+Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions.
+
+Our servers are in the United States.
+
+We won't use your data for anything else unless you agree or the law requires it.
+
+## How Long We Keep It
+
+We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days.
+
+## Your Choices
+
+You can update your name, email address and other account details at any time in Settings.
+
+## Security
+
+All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication.
+
+If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.
+
+## Getting a Copy of Your Data
+
+You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge.
+
+## Complaints
+
+If you have a privacy concern, email our Data Protection Officer and we will look into it and reply.

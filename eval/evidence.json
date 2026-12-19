@@ -1,0 +1,1285 @@
+{
+ "synth-clinic-full": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P1-R2": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "We ask for your express consent, in writing on our patient intake form, before collecting health information. For less sensitive information, such as your appointment preferences, we may rely on implied consent."
+  ],
+  "P3-R2": [
+   "You may withdraw your consent at any time by contacting our Privacy Officer, subject to legal or contractual restrictions. If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P5-R2": [
+   "We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P7-R1": [
+   "We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P9-R1": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R2": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R2": [
+   "If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca."
+  ]
+ },
+ "synth-clinic-weak": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our office manager looks after privacy questions. Please speak to the front desk if you have any questions."
+  ],
+  "P1-R2": [
+   "Our office manager looks after privacy questions. Please speak to the front desk if you have any questions."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We use your information to run our clinic."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "We ask for your express consent, in writing on our patient intake form, before collecting health information. For less sensitive information, such as your appointment preferences, we may rely on implied consent."
+  ],
+  "P3-R2": [
+   "You may withdraw your consent at any time by contacting our Privacy Officer, subject to legal or contractual restrictions. If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We may share information with third parties from time to time."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P5-R2": [
+   "We keep records for as long as necessary."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P7-R1": [
+   "We take the security of your information seriously."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P9-R1": [
+   "You can ask to see your dental records."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R2": [
+   "If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca."
+  ]
+ },
+ "synth-clinic-no-retention": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P1-R2": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "We ask for your express consent, in writing on our patient intake form, before collecting health information. For less sensitive information, such as your appointment preferences, we may rely on implied consent."
+  ],
+  "P3-R2": [
+   "You may withdraw your consent at any time by contacting our Privacy Officer, subject to legal or contractual restrictions. If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P7-R1": [
+   "We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P9-R1": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R2": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R2": [
+   "If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca."
+  ]
+ },
+ "synth-clinic-no-accountability": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "We ask for your express consent, in writing on our patient intake form, before collecting health information. For less sensitive information, such as your appointment preferences, we may rely on implied consent."
+  ],
+  "P3-R2": [
+   "You may withdraw your consent at any time by contacting our Privacy Officer, subject to legal or contractual restrictions. If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P5-R2": [
+   "We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P7-R1": [
+   "We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P9-R1": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R2": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ]
+ },
+ "synth-clinic-no-access": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P1-R2": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "We ask for your express consent, in writing on our patient intake form, before collecting health information. For less sensitive information, such as your appointment preferences, we may rely on implied consent."
+  ],
+  "P3-R2": [
+   "You may withdraw your consent at any time by contacting our Privacy Officer, subject to legal or contractual restrictions. If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P5-R2": [
+   "We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P7-R1": [
+   "We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R2": [
+   "If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca."
+  ]
+ },
+ "synth-clinic-no-consent": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P1-R2": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P5-R2": [
+   "We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P7-R1": [
+   "We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P9-R1": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R2": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R2": [
+   "If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca."
+  ]
+ },
+ "synth-clinic-no-security": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P1-R2": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P4-R1": [
+   "We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P4-R2": [
+   "We only collect the information we need for these purposes."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "We ask for your express consent, in writing on our patient intake form, before collecting health information. For less sensitive information, such as your appointment preferences, we may rely on implied consent."
+  ],
+  "P3-R2": [
+   "You may withdraw your consent at any time by contacting our Privacy Officer, subject to legal or contractual restrictions. If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R4": [
+   "We may disclose information without consent in response to a court order, warrant or subpoena."
+  ],
+  "P5-R2": [
+   "We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P8-R2": [
+   "We do not share personal information with any related companies. Maple Grove Dental is a single, independent clinic."
+  ],
+  "P9-R1": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R2": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R2": [
+   "If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca."
+  ]
+ },
+ "synth-clinic-mixed": {
+  "P8-R1": [
+   "Last updated: January 15, 2026. This policy explains how Maple Grove Dental Clinic, a fictional clinic, handles the personal information of patients. We will post any changes on this page and tell patients about important changes at their next visit."
+  ],
+  "P1-R1": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P1-R2": [
+   "Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA. You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario."
+  ],
+  "P4-R1": [
+   "We collect the information you give us when you become a patient."
+  ],
+  "P2-R1": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R2": [
+   "We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider. We explain these purposes when you first register as a patient, before we collect your information."
+  ],
+  "P2-R3": [
+   "If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so."
+  ],
+  "P3-R1": [
+   "By visiting our clinic you agree to this policy."
+  ],
+  "P3-R2": [
+   "You can opt out of appointment reminder text messages."
+  ],
+  "P3-R3": [
+   "Signing up for our newsletter is optional and is not a condition of receiving care."
+  ],
+  "P3-R4": [
+   "For patients under 16, we collect information from, and ask for consent from, a parent or guardian."
+  ],
+  "P3-R5": [
+   "We share information with your dental insurer to process claims, with dental laboratories that make crowns and appliances for you, and with specialists you are referred to. We do not sell personal information."
+  ],
+  "P1-R3": [
+   "Our practice management software provider and our cloud backup provider process information on our behalf. Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us."
+  ],
+  "P1-R4": [
+   "Some backups may be stored outside Canada."
+  ],
+  "P5-R1": [
+   "We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law."
+  ],
+  "P5-R2": [
+   "We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires."
+  ],
+  "P5-R3": [
+   "When records are no longer needed, we securely shred paper files and permanently erase electronic records."
+  ],
+  "P6-R1": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P6-R2": [
+   "We try to keep your information accurate, complete and up to date. Please tell us at your next visit, or by email, if your contact or insurance details change so we can update your file."
+  ],
+  "P7-R1": [
+   "We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication."
+  ],
+  "P7-R2": [
+   "All staff sign a confidentiality agreement and receive privacy training every year."
+  ],
+  "P7-R3": [
+   "If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada."
+  ],
+  "P9-R1": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R2": [
+   "You can ask for access to the personal information we hold about you by writing to our Privacy Officer. We will respond within 30 days. Access is free of charge, except for a minimal fee for copies of large records, which we will tell you about in advance."
+  ],
+  "P9-R3": [
+   "If you show that information we hold is inaccurate or incomplete, we will correct it. If we disagree, we will record your challenge in your file."
+  ],
+  "P10-R1": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ],
+  "P10-R3": [
+   "If you have a concern or complaint about how we handle your information, please contact our Privacy Officer. We investigate all complaints and will tell you what we have done."
+  ]
+ },
+ "synth-app-full": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P1-R1": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P1-R2": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R1": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R3": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R2": [
+   "You can withdraw your consent at any time by deleting your account in Settings or by emailing us. If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States and Ireland. Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P5-R2": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P5-R3": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P7-R1": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R2": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P9-R1": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P9-R2": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R2": [
+   "You also have the right to complain to the Office of the Privacy Commissioner of Canada."
+  ]
+ },
+ "synth-app-weak": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use data to make Pocketlist better."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R1": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R3": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R2": [
+   "You can withdraw your consent at any time by deleting your account in Settings or by emailing us. If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with partners."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States and Ireland. Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P5-R2": [
+   "We keep your data for as long as we need it."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P7-R1": [
+   "We use industry-standard security."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P9-R1": [
+   "You can export your lists from the app."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R2": [
+   "You also have the right to complain to the Office of the Privacy Commissioner of Canada."
+  ]
+ },
+ "synth-app-no-retention": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P1-R1": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P1-R2": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R1": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R3": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R2": [
+   "You can withdraw your consent at any time by deleting your account in Settings or by emailing us. If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States and Ireland. Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P7-R1": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R2": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P9-R1": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P9-R2": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R2": [
+   "You also have the right to complain to the Office of the Privacy Commissioner of Canada."
+  ]
+ },
+ "synth-app-no-accountability": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R1": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R3": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R2": [
+   "You can withdraw your consent at any time by deleting your account in Settings or by emailing us. If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States and Ireland. Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P5-R2": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P5-R3": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P7-R1": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R2": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P9-R1": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P9-R2": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ]
+ },
+ "synth-app-no-access": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P1-R1": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P1-R2": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R1": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R3": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R2": [
+   "You can withdraw your consent at any time by deleting your account in Settings or by emailing us. If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States and Ireland. Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P5-R2": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P5-R3": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P7-R1": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R2": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R2": [
+   "You also have the right to complain to the Office of the Privacy Commissioner of Canada."
+  ]
+ },
+ "synth-app-no-consent": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P1-R1": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P1-R2": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States and Ireland. Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P5-R2": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P5-R3": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P7-R1": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R2": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P9-R1": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P9-R2": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R2": [
+   "You also have the right to complain to the Office of the Privacy Commissioner of Canada."
+  ]
+ },
+ "synth-app-no-security": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P1-R1": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P1-R2": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P4-R1": [
+   "When you sign up we collect your name, email address and password. When you use the app we store the lists and reminders you create, your device type, and your IP address."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P4-R2": [
+   "We try to collect as little as possible and only collect what we need to run the app."
+  ],
+  "P3-R1": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R3": [
+   "We ask you to tick a box to give express consent to this notice when you sign up. Product update emails are opt-in and are not required to use the app."
+  ],
+  "P3-R2": [
+   "You can withdraw your consent at any time by deleting your account in Settings or by emailing us. If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R4": [
+   "We may hand over data if we receive a valid court order or a lawful request from law enforcement."
+  ],
+  "P5-R2": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P5-R3": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P9-R1": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P9-R2": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R2": [
+   "You also have the right to complain to the Office of the Privacy Commissioner of Canada."
+  ]
+ },
+ "synth-app-mixed": {
+  "P8-R1": [
+   "Pocketlist is a fictional to-do list app made by Pocketlist Labs Inc. in Waterloo, Ontario. This notice explains what we do with your data. Effective date: June 1, 2026."
+  ],
+  "P1-R1": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P1-R2": [
+   "Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law. Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario."
+  ],
+  "P4-R1": [
+   "We collect some account and usage data."
+  ],
+  "P4-R3": [
+   "Our website uses cookies for login and for basic analytics. You can turn off analytics cookies in the cookie banner or block cookies in your browser settings."
+  ],
+  "P2-R1": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P2-R2": [
+   "We use your data to run your account, sync your lists across devices, send the reminders you set, and fix bugs. We show you these purposes on the sign-up screen before you create an account."
+  ],
+  "P3-R1": [
+   "By using Pocketlist you agree to this notice."
+  ],
+  "P3-R2": [
+   "You can unsubscribe from our emails at any time."
+  ],
+  "P3-R4": [
+   "Pocketlist is not intended for children under 13, and we do not knowingly collect their information."
+  ],
+  "P3-R5": [
+   "We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services. We never sell your data or share it with advertisers."
+  ],
+  "P1-R3": [
+   "Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions."
+  ],
+  "P1-R4": [
+   "Our servers are in the United States."
+  ],
+  "P5-R1": [
+   "We won't use your data for anything else unless you agree or the law requires it."
+  ],
+  "P5-R2": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P5-R3": [
+   "We keep your data while your account is open. If you delete your account, we delete your lists within 30 days and remove backups within 90 days."
+  ],
+  "P6-R2": [
+   "You can update your name, email address and other account details at any time in Settings."
+  ],
+  "P7-R1": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R2": [
+   "All data is encrypted in transit with TLS and at rest. Only a small number of engineers can access production systems, using two-factor authentication."
+  ],
+  "P7-R3": [
+   "If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law."
+  ],
+  "P9-R1": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P9-R2": [
+   "You can request a copy of your personal data by emailing dpo@pocketlist.example. We reply within 30 days and there is no charge."
+  ],
+  "P10-R1": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ],
+  "P10-R3": [
+   "If you have a privacy concern, email our Data Protection Officer and we will look into it and reply."
+  ]
+ }
+}

@@ -1,0 +1,193 @@
+doc_id,requirement_id,principle,predicted,confidence,needs_review,quote,quote_verified,flags,model_quote_invalid,label
+synth-clinic-no-retention,P1-R1,P1,met,0.7,False,Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA.,True,,False,met
+synth-clinic-no-retention,P1-R2,P1,met,0.7,False,"You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario.",True,,False,met
+synth-clinic-no-retention,P1-R3,P1,partially_met,0.55,False,Our practice management software provider and our cloud backup provider process information on our behalf.,True,,False,met
+synth-clinic-no-retention,P1-R4,P1,met,0.7,False,"Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country.",True,,False,met
+synth-clinic-no-retention,P2-R1,P2,met,0.7,False,"We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider.",True,,False,met
+synth-clinic-no-retention,P2-R2,P2,met,0.7,False,"We explain these purposes when you first register as a patient, before we collect your information.",True,,False,met
+synth-clinic-no-retention,P2-R3,P2,met,0.7,False,"If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so.",True,,False,met
+synth-clinic-no-retention,P3-R1,P3,met,0.7,False,"We ask for your express consent, in writing on our patient intake form, before collecting health information.",True,,False,met
+synth-clinic-no-retention,P3-R2,P3,met,0.7,False,"If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you.",True,,False,met
+synth-clinic-no-retention,P3-R3,P3,partially_met,0.55,False,Signing up for our newsletter is optional and is not a condition of receiving care.,True,,False,met
+synth-clinic-no-retention,P3-R4,P3,met,0.7,False,"For patients under 16, we collect information from, and ask for consent from, a parent or guardian.",True,,False,met
+synth-clinic-no-retention,P3-R5,P3,met,0.7,False,We do not sell personal information.,True,,False,met
+synth-clinic-no-retention,P4-R1,P4,met,0.7,False,"We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details.",True,,False,met
+synth-clinic-no-retention,P4-R2,P4,met,0.7,False,We only collect the information we need for these purposes.,True,,False,met
+synth-clinic-no-retention,P4-R3,P4,missing,0.6,False,,False,,False,missing
+synth-clinic-no-retention,P5-R1,P5,met,0.7,False,"We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law.",True,,False,met
+synth-clinic-no-retention,P5-R2,P5,missing,0.6,False,,False,,False,missing
+synth-clinic-no-retention,P5-R3,P5,missing,0.6,False,,False,,False,missing
+synth-clinic-no-retention,P5-R4,P5,met,0.7,False,"Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country.",True,,False,met
+synth-clinic-no-retention,P6-R1,P6,met,0.7,False,"We try to keep your information accurate, complete and up to date.",True,,False,met
+synth-clinic-no-retention,P6-R2,P6,missing,0.6,False,,False,,False,met
+synth-clinic-no-retention,P7-R1,P7,met,0.7,False,"Our backup provider stores encrypted copies of records in the United States, where they may be accessed by courts, law enforcement and national security authorities under the laws of that country.",True,,False,met
+synth-clinic-no-retention,P7-R2,P7,met,0.7,False,All staff sign a confidentiality agreement and receive privacy training every year.,True,,False,met
+synth-clinic-no-retention,P7-R3,P7,met,0.7,False,"If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada.",True,,False,met
+synth-clinic-no-retention,P8-R1,P8,met,0.7,False,"Last updated: January 15, 2026.",True,,False,met
+synth-clinic-no-retention,P8-R2,P8,met,0.7,False,We do not share personal information with any related companies.,True,,False,met
+synth-clinic-no-retention,P9-R1,P9,met,0.7,False,You can ask for access to the personal information we hold about you by writing to our Privacy Officer.,True,,False,met
+synth-clinic-no-retention,P9-R2,P9,met,0.7,False,We will respond within 30 days.,True,,False,met
+synth-clinic-no-retention,P9-R3,P9,partially_met,0.55,False,"If you show that information we hold is inaccurate or incomplete, we will correct it.",True,,False,met
+synth-clinic-no-retention,P10-R1,P10,met,0.7,False,"If you have a concern or complaint about how we handle your information, please contact our Privacy Officer.",True,,False,met
+synth-clinic-no-retention,P10-R2,P10,met,0.7,False,"If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada.",True,,False,met
+synth-clinic-no-retention,P10-R3,P10,met,0.7,False,We investigate all complaints and will tell you what we have done.,True,,False,met
+synth-clinic-no-security,P1-R1,P1,met,0.7,False,Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA.,True,,False,met
+synth-clinic-no-security,P1-R2,P1,met,0.7,False,"You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario.",True,,False,met
+synth-clinic-no-security,P1-R3,P1,partially_met,0.55,False,Our practice management software provider and our cloud backup provider process information on our behalf.,True,,False,met
+synth-clinic-no-security,P1-R4,P1,missing,0.6,False,,False,,False,missing
+synth-clinic-no-security,P2-R1,P2,met,0.7,False,"We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider.",True,,False,met
+synth-clinic-no-security,P2-R2,P2,met,0.7,False,"We explain these purposes when you first register as a patient, before we collect your information.",True,,False,met
+synth-clinic-no-security,P2-R3,P2,met,0.7,False,"If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so.",True,,False,met
+synth-clinic-no-security,P3-R1,P3,met,0.7,False,"We ask for your express consent, in writing on our patient intake form, before collecting health information.",True,,False,met
+synth-clinic-no-security,P3-R2,P3,met,0.7,False,"If you withdraw consent, we may not be able to provide some services, and we will explain the implications to you.",True,,False,met
+synth-clinic-no-security,P3-R3,P3,partially_met,0.55,False,Signing up for our newsletter is optional and is not a condition of receiving care.,True,,False,met
+synth-clinic-no-security,P3-R4,P3,met,0.7,False,"For patients under 16, we collect information from, and ask for consent from, a parent or guardian.",True,,False,met
+synth-clinic-no-security,P3-R5,P3,met,0.7,False,We do not sell personal information.,True,,False,met
+synth-clinic-no-security,P4-R1,P4,met,0.7,False,"We collect your name, date of birth, address, phone number, email address, health card number, dental and medical history, and insurance details.",True,,False,met
+synth-clinic-no-security,P4-R2,P4,met,0.7,False,We only collect the information we need for these purposes.,True,,False,met
+synth-clinic-no-security,P4-R3,P4,missing,0.6,False,,False,,False,missing
+synth-clinic-no-security,P5-R1,P5,met,0.7,False,"We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law.",True,,False,met
+synth-clinic-no-security,P5-R2,P5,met,0.7,False,"We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires.",True,,False,met
+synth-clinic-no-security,P5-R3,P5,met,0.7,False,"When records are no longer needed, we securely shred paper files and permanently erase electronic records.",True,,False,met
+synth-clinic-no-security,P5-R4,P5,met,0.7,False,"We may disclose information without consent in response to a court order, warrant or subpoena.",True,,False,met
+synth-clinic-no-security,P6-R1,P6,met,0.7,False,"We try to keep your information accurate, complete and up to date.",True,,False,met
+synth-clinic-no-security,P6-R2,P6,missing,0.6,False,,False,,False,met
+synth-clinic-no-security,P7-R1,P7,partially_met,0.55,False,Our contracts require them to protect it to the same standard we do and to use it only for the services they provide to us.,True,,False,missing
+synth-clinic-no-security,P7-R2,P7,missing,0.6,False,,False,,False,missing
+synth-clinic-no-security,P7-R3,P7,missing,0.6,False,,False,,False,missing
+synth-clinic-no-security,P8-R1,P8,met,0.7,False,"Last updated: January 15, 2026.",True,,False,met
+synth-clinic-no-security,P8-R2,P8,met,0.7,False,We do not share personal information with any related companies.,True,,False,met
+synth-clinic-no-security,P9-R1,P9,met,0.7,False,You can ask for access to the personal information we hold about you by writing to our Privacy Officer.,True,,False,met
+synth-clinic-no-security,P9-R2,P9,met,0.7,False,We will respond within 30 days.,True,,False,met
+synth-clinic-no-security,P9-R3,P9,partially_met,0.55,False,"If you show that information we hold is inaccurate or incomplete, we will correct it.",True,,False,met
+synth-clinic-no-security,P10-R1,P10,met,0.7,False,"If you have a concern or complaint about how we handle your information, please contact our Privacy Officer.",True,,False,met
+synth-clinic-no-security,P10-R2,P10,met,0.7,False,"If you are not satisfied with our response, you can file a complaint with the Office of the Privacy Commissioner of Canada at priv.gc.ca.",True,,False,met
+synth-clinic-no-security,P10-R3,P10,met,0.7,False,We investigate all complaints and will tell you what we have done.,True,,False,met
+synth-clinic-mixed,P1-R1,P1,met,0.7,False,Our Privacy Officer is accountable for our compliance with this policy and with PIPEDA.,True,,False,met
+synth-clinic-mixed,P1-R2,P1,met,0.7,False,"You can reach the Privacy Officer at privacy@maplegrove.example, by phone at 416-555-0142, or by mail at 120 Front Street, Suite 300, Toronto, Ontario.",True,,False,met
+synth-clinic-mixed,P1-R3,P1,partially_met,0.55,False,Our practice management software provider and our cloud backup provider process information on our behalf.,True,,False,met
+synth-clinic-mixed,P1-R4,P1,partially_met,0.55,False,Some backups may be stored outside Canada.,True,,False,partially_met
+synth-clinic-mixed,P2-R1,P2,met,0.7,False,"We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider.",True,,False,met
+synth-clinic-mixed,P2-R2,P2,met,0.7,False,"We explain these purposes when you first register as a patient, before we collect your information.",True,,False,met
+synth-clinic-mixed,P2-R3,P2,met,0.7,False,"If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so.",True,,False,met
+synth-clinic-mixed,P3-R1,P3,partially_met,0.55,False,"If we want to use your information for a new purpose, we will tell you and ask for your consent before doing so.",True,,False,partially_met
+synth-clinic-mixed,P3-R2,P3,partially_met,0.55,False,You can opt out of appointment reminder text messages.,True,,False,partially_met
+synth-clinic-mixed,P3-R3,P3,partially_met,0.55,False,Signing up for our newsletter is optional and is not a condition of receiving care.,True,,False,met
+synth-clinic-mixed,P3-R4,P3,met,0.7,False,"For patients under 16, we collect information from, and ask for consent from, a parent or guardian.",True,,False,met
+synth-clinic-mixed,P3-R5,P3,met,0.7,False,We do not sell personal information.,True,,False,met
+synth-clinic-mixed,P4-R1,P4,missing,0.6,False,,False,,False,partially_met
+synth-clinic-mixed,P4-R2,P4,missing,0.6,False,,False,,False,missing
+synth-clinic-mixed,P4-R3,P4,missing,0.6,False,,False,,False,missing
+synth-clinic-mixed,P5-R1,P5,met,0.7,False,"We do not use or disclose your information for purposes other than those described here without your consent, except where required or permitted by law.",True,,False,met
+synth-clinic-mixed,P5-R2,P5,met,0.7,False,"We keep patient records for 10 years after your last visit, or for 10 years after a minor patient turns 18, as our regulator requires.",True,,False,met
+synth-clinic-mixed,P5-R3,P5,met,0.7,False,"When records are no longer needed, we securely shred paper files and permanently erase electronic records.",True,,False,met
+synth-clinic-mixed,P5-R4,P5,partially_met,0.55,False,"We collect this information to provide dental care, to book and remind you of appointments, to bill you or your insurer, and to meet our legal obligations as a regulated health provider.",True,,False,missing
+synth-clinic-mixed,P6-R1,P6,met,0.7,False,"We try to keep your information accurate, complete and up to date.",True,,False,met
+synth-clinic-mixed,P6-R2,P6,missing,0.6,False,,False,,False,met
+synth-clinic-mixed,P7-R1,P7,met,0.7,False,"We protect information with physical safeguards such as locked file rooms, organizational safeguards such as need-to-know access, and technical safeguards such as encryption and multi-factor authentication.",True,,False,met
+synth-clinic-mixed,P7-R2,P7,met,0.7,False,All staff sign a confidentiality agreement and receive privacy training every year.,True,,False,met
+synth-clinic-mixed,P7-R3,P7,met,0.7,False,"If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada.",True,,False,met
+synth-clinic-mixed,P8-R1,P8,met,0.7,False,"Last updated: January 15, 2026.",True,,False,met
+synth-clinic-mixed,P8-R2,P8,missing,0.6,False,,False,,False,missing
+synth-clinic-mixed,P9-R1,P9,met,0.7,False,You can ask for access to the personal information we hold about you by writing to our Privacy Officer.,True,,False,met
+synth-clinic-mixed,P9-R2,P9,met,0.7,False,We will respond within 30 days.,True,,False,met
+synth-clinic-mixed,P9-R3,P9,partially_met,0.55,False,"If you show that information we hold is inaccurate or incomplete, we will correct it.",True,,False,met
+synth-clinic-mixed,P10-R1,P10,met,0.7,False,"If you have a concern or complaint about how we handle your information, please contact our Privacy Officer.",True,,False,met
+synth-clinic-mixed,P10-R2,P10,met,0.7,False,"If a breach of our safeguards creates a real risk of significant harm, we will notify you and report it to the Privacy Commissioner of Canada.",True,,False,missing
+synth-clinic-mixed,P10-R3,P10,met,0.7,False,We investigate all complaints and will tell you what we have done.,True,,False,met
+synth-app-no-retention,P1-R1,P1,met,0.7,False,"Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law.",True,,False,met
+synth-app-no-retention,P1-R2,P1,partially_met,0.55,False,"Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario.",True,,False,met
+synth-app-no-retention,P1-R3,P1,met,0.7,False,Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions.,True,,False,met
+synth-app-no-retention,P1-R4,P1,partially_met,0.55,False,Our servers are in the United States and Ireland.,True,,False,met
+synth-app-no-retention,P2-R1,P2,partially_met,0.55,False,We show you these purposes on the sign-up screen before you create an account.,True,,False,met
+synth-app-no-retention,P2-R2,P2,partially_met,0.55,False,"When you sign up we collect your name, email address and password.",True,,False,met
+synth-app-no-retention,P2-R3,P2,missing,0.6,False,,False,,False,missing
+synth-app-no-retention,P3-R1,P3,met,0.7,False,We ask you to tick a box to give express consent to this notice when you sign up.,True,,False,met
+synth-app-no-retention,P3-R2,P3,met,0.7,False,You can withdraw your consent at any time by deleting your account in Settings or by emailing us.,True,,False,met
+synth-app-no-retention,P3-R3,P3,met,0.7,False,Product update emails are opt-in and are not required to use the app.,True,,False,met
+synth-app-no-retention,P3-R4,P3,met,0.7,False,"Pocketlist is not intended for children under 13, and we do not knowingly collect their information.",True,,False,met
+synth-app-no-retention,P3-R5,P3,met,0.7,False,"We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services.",True,,False,met
+synth-app-no-retention,P4-R1,P4,met,0.7,False,"When you sign up we collect your name, email address and password.",True,,False,met
+synth-app-no-retention,P4-R2,P4,met,0.7,False,We try to collect as little as possible and only collect what we need to run the app.,True,,False,met
+synth-app-no-retention,P4-R3,P4,met,0.7,False,You can turn off analytics cookies in the cookie banner or block cookies in your browser settings.,True,,False,met
+synth-app-no-retention,P5-R1,P5,partially_met,0.55,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,met
+synth-app-no-retention,P5-R2,P5,missing,0.6,False,,False,,False,missing
+synth-app-no-retention,P5-R3,P5,met,0.7,False,"If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted.",True,,False,missing
+synth-app-no-retention,P5-R4,P5,met,0.7,False,Data stored there is subject to the laws of those countries and may be accessed by their courts and law enforcement authorities.,True,,False,met
+synth-app-no-retention,P6-R1,P6,missing,0.6,False,,False,,False,missing
+synth-app-no-retention,P6-R2,P6,missing,0.6,False,,False,,False,met
+synth-app-no-retention,P7-R1,P7,met,0.7,False,All data is encrypted in transit with TLS and at rest.,True,,False,met
+synth-app-no-retention,P7-R2,P7,missing,0.6,False,,False,,False,met
+synth-app-no-retention,P7-R3,P7,met,0.7,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,met
+synth-app-no-retention,P8-R1,P8,met,0.7,False,"Effective date: June 1, 2026.",True,,False,met
+synth-app-no-retention,P8-R2,P8,missing,0.6,False,,False,,False,missing
+synth-app-no-retention,P9-R1,P9,met,0.7,False,You can request a copy of your personal data by emailing dpo@pocketlist.example.,True,,False,met
+synth-app-no-retention,P9-R2,P9,met,0.7,False,We reply within 30 days and there is no charge.,True,,False,met
+synth-app-no-retention,P9-R3,P9,missing,0.6,False,,False,,False,missing
+synth-app-no-retention,P10-R1,P10,met,0.7,False,"If you have a privacy concern, email our Data Protection Officer and we will look into it and reply.",True,,False,met
+synth-app-no-retention,P10-R2,P10,met,0.7,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,met
+synth-app-no-retention,P10-R3,P10,missing,0.6,False,,False,,False,partially_met
+synth-app-no-security,P1-R1,P1,met,0.7,False,"Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law.",True,,False,met
+synth-app-no-security,P1-R2,P1,partially_met,0.55,False,"Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario.",True,,False,met
+synth-app-no-security,P1-R3,P1,met,0.7,False,Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions.,True,,False,met
+synth-app-no-security,P1-R4,P1,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P2-R1,P2,partially_met,0.55,False,We show you these purposes on the sign-up screen before you create an account.,True,,False,met
+synth-app-no-security,P2-R2,P2,partially_met,0.55,False,"When you sign up we collect your name, email address and password.",True,,False,met
+synth-app-no-security,P2-R3,P2,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P3-R1,P3,met,0.7,False,We ask you to tick a box to give express consent to this notice when you sign up.,True,,False,met
+synth-app-no-security,P3-R2,P3,met,0.7,False,You can withdraw your consent at any time by deleting your account in Settings or by emailing us.,True,,False,met
+synth-app-no-security,P3-R3,P3,met,0.7,False,Product update emails are opt-in and are not required to use the app.,True,,False,met
+synth-app-no-security,P3-R4,P3,met,0.7,False,"Pocketlist is not intended for children under 13, and we do not knowingly collect their information.",True,,False,met
+synth-app-no-security,P3-R5,P3,met,0.7,False,"We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services.",True,,False,met
+synth-app-no-security,P4-R1,P4,met,0.7,False,"When you sign up we collect your name, email address and password.",True,,False,met
+synth-app-no-security,P4-R2,P4,met,0.7,False,We try to collect as little as possible and only collect what we need to run the app.,True,,False,met
+synth-app-no-security,P4-R3,P4,met,0.7,False,You can turn off analytics cookies in the cookie banner or block cookies in your browser settings.,True,,False,met
+synth-app-no-security,P5-R1,P5,missing,0.6,False,,False,,False,met
+synth-app-no-security,P5-R2,P5,missing,0.6,False,,False,,False,met
+synth-app-no-security,P5-R3,P5,met,0.7,False,"If you withdraw consent, we will no longer be able to provide the app to you, and your lists will be deleted.",True,,False,met
+synth-app-no-security,P5-R4,P5,met,0.7,False,We may hand over data if we receive a valid court order or a lawful request from law enforcement.,True,,False,met
+synth-app-no-security,P6-R1,P6,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P6-R2,P6,missing,0.6,False,,False,,False,met
+synth-app-no-security,P7-R1,P7,partially_met,0.55,False,"Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law.",True,,False,missing
+synth-app-no-security,P7-R2,P7,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P7-R3,P7,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P8-R1,P8,met,0.7,False,"Effective date: June 1, 2026.",True,,False,met
+synth-app-no-security,P8-R2,P8,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P9-R1,P9,met,0.7,False,You can request a copy of your personal data by emailing dpo@pocketlist.example.,True,,False,met
+synth-app-no-security,P9-R2,P9,met,0.7,False,We reply within 30 days and there is no charge.,True,,False,met
+synth-app-no-security,P9-R3,P9,missing,0.6,False,,False,,False,missing
+synth-app-no-security,P10-R1,P10,met,0.7,False,"If you have a privacy concern, email our Data Protection Officer and we will look into it and reply.",True,,False,met
+synth-app-no-security,P10-R2,P10,met,0.7,False,You also have the right to complain to the Office of the Privacy Commissioner of Canada.,True,,False,met
+synth-app-no-security,P10-R3,P10,missing,0.6,False,,False,,False,partially_met
+synth-app-mixed,P1-R1,P1,met,0.7,False,"Our Data Protection Officer, Priya Nair, is responsible for our compliance with Canadian privacy law.",True,,False,met
+synth-app-mixed,P1-R2,P1,partially_met,0.55,False,"Email dpo@pocketlist.example or write to Pocketlist Labs, 55 King Street North, Waterloo, Ontario.",True,,False,met
+synth-app-mixed,P1-R3,P1,met,0.7,False,Every vendor signs a data processing agreement that requires them to keep your data secure and to use it only on our instructions.,True,,False,met
+synth-app-mixed,P1-R4,P1,partially_met,0.55,False,Our servers are in the United States.,True,,False,partially_met
+synth-app-mixed,P2-R1,P2,partially_met,0.55,False,We show you these purposes on the sign-up screen before you create an account.,True,,False,met
+synth-app-mixed,P2-R2,P2,missing,0.6,False,,False,,False,met
+synth-app-mixed,P2-R3,P2,missing,0.6,False,,False,,False,missing
+synth-app-mixed,P3-R1,P3,partially_met,0.55,False,By using Pocketlist you agree to this notice.,True,,False,partially_met
+synth-app-mixed,P3-R2,P3,partially_met,0.55,False,You can unsubscribe from our emails at any time.,True,,False,partially_met
+synth-app-mixed,P3-R3,P3,missing,0.6,False,,False,,False,missing
+synth-app-mixed,P3-R4,P3,met,0.7,False,"Pocketlist is not intended for children under 13, and we do not knowingly collect their information.",True,,False,met
+synth-app-mixed,P3-R5,P3,met,0.7,False,"We share data with our hosting provider, our email delivery service and our crash-reporting tool, only so they can provide those services.",True,,False,met
+synth-app-mixed,P4-R1,P4,met,0.7,False,"You can update your name, email address and other account details at any time in Settings.",True,,False,partially_met
+synth-app-mixed,P4-R2,P4,missing,0.6,False,,False,,False,missing
+synth-app-mixed,P4-R3,P4,met,0.7,False,You can turn off analytics cookies in the cookie banner or block cookies in your browser settings.,True,,False,met
+synth-app-mixed,P5-R1,P5,partially_met,0.55,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,met
+synth-app-mixed,P5-R2,P5,missing,0.6,False,,False,,False,met
+synth-app-mixed,P5-R3,P5,partially_met,0.55,False,"If you delete your account, we delete your lists within 30 days and remove backups within 90 days.",True,,False,met
+synth-app-mixed,P5-R4,P5,partially_met,0.55,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,missing
+synth-app-mixed,P6-R1,P6,missing,0.6,False,,False,,False,missing
+synth-app-mixed,P6-R2,P6,missing,0.6,False,,False,,False,met
+synth-app-mixed,P7-R1,P7,met,0.7,False,All data is encrypted in transit with TLS and at rest.,True,,False,met
+synth-app-mixed,P7-R2,P7,missing,0.6,False,,False,,False,met
+synth-app-mixed,P7-R3,P7,met,0.7,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,met
+synth-app-mixed,P8-R1,P8,met,0.7,False,"Effective date: June 1, 2026.",True,,False,met
+synth-app-mixed,P8-R2,P8,missing,0.6,False,,False,,False,missing
+synth-app-mixed,P9-R1,P9,met,0.7,False,You can request a copy of your personal data by emailing dpo@pocketlist.example.,True,,False,met
+synth-app-mixed,P9-R2,P9,met,0.7,False,We reply within 30 days and there is no charge.,True,,False,met
+synth-app-mixed,P9-R3,P9,missing,0.6,False,,False,,False,missing
+synth-app-mixed,P10-R1,P10,met,0.7,False,"If you have a privacy concern, email our Data Protection Officer and we will look into it and reply.",True,,False,met
+synth-app-mixed,P10-R2,P10,met,0.7,False,"If there is a data breach that could seriously harm you, we will notify you by email and report it to the Privacy Commissioner as required by law.",True,,False,missing
+synth-app-mixed,P10-R3,P10,missing,0.6,False,,False,,False,partially_met

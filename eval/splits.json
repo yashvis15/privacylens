@@ -1,0 +1,22 @@
+{
+  "dev": [
+    "synth-clinic-full",
+    "synth-clinic-weak",
+    "synth-clinic-no-accountability",
+    "synth-clinic-no-access",
+    "synth-clinic-no-consent",
+    "synth-app-full",
+    "synth-app-weak",
+    "synth-app-no-accountability",
+    "synth-app-no-access",
+    "synth-app-no-consent"
+  ],
+  "test": [
+    "synth-clinic-no-retention",
+    "synth-clinic-no-security",
+    "synth-clinic-mixed",
+    "synth-app-no-retention",
+    "synth-app-no-security",
+    "synth-app-mixed"
+  ]
+}

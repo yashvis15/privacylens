@@ -1,0 +1,108 @@
+{
+  "run": {
+    "prompt_version": "checker_v2",
+    "model": "rules-baseline",
+    "retrieval_mode": "hybrid",
+    "date": "2026-12-19",
+    "split": "test",
+    "documents": 6,
+    "requirements": 32,
+    "synthetic": true
+  },
+  "overall": {
+    "precision": 0.56,
+    "recall": 0.913,
+    "f1": 0.6942,
+    "support": 46,
+    "quote_valid_rate": 1.0,
+    "seconds_per_doc": 0.265,
+    "three_class_accuracy": 0.7656
+  },
+  "by_principle": [
+    {
+      "principle": "P1",
+      "name": "Accountability",
+      "precision": 0.3636,
+      "recall": 1.0,
+      "f1": 0.5333,
+      "support": 4
+    },
+    {
+      "principle": "P2",
+      "name": "Identifying purposes",
+      "precision": 0.3333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "support": 3
+    },
+    {
+      "principle": "P3",
+      "name": "Consent",
+      "precision": 0.625,
+      "recall": 1.0,
+      "f1": 0.7692,
+      "support": 5
+    },
+    {
+      "principle": "P4",
+      "name": "Limiting collection",
+      "precision": 1.0,
+      "recall": 0.8571,
+      "f1": 0.9231,
+      "support": 7
+    },
+    {
+      "principle": "P5",
+      "name": "Limiting use, disclosure and retention",
+      "precision": 0.4545,
+      "recall": 0.8333,
+      "f1": 0.5882,
+      "support": 6
+    },
+    {
+      "principle": "P6",
+      "name": "Accuracy",
+      "precision": 0.3333,
+      "recall": 1.0,
+      "f1": 0.5,
+      "support": 3
+    },
+    {
+      "principle": "P7",
+      "name": "Safeguards",
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571,
+      "support": 6
+    },
+    {
+      "principle": "P8",
+      "name": "Openness",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 4
+    },
+    {
+      "principle": "P9",
+      "name": "Individual access",
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "support": 3
+    },
+    {
+      "principle": "P10",
+      "name": "Challenging compliance",
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "support": 5
+    }
+  ],
+  "charts": [
+    "f1_by_principle_test.png",
+    "confusion_matrix_test.png"
+  ],
+  "notes": "Starter test set of constructed documents with known, deliberately removed sections. Add hand-labeled real policies before quoting these numbers anywhere."
+}

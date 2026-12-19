@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Node
+node_modules/
+dist/
+frontend/test-results/
+frontend/playwright-report/
+
+# Secrets and local data
+.env
+*.db
+*.sqlite3
+backend/storage/
+storage/
+chroma/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

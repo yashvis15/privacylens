@@ -1,0 +1,2 @@
+# Embedding model (IBM Granite embeddings via sentence-transformers)
+sentence-transformers>=3.0

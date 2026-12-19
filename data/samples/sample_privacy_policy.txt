@@ -1,0 +1,45 @@
+# Northbrook Tutoring Privacy Policy
+
+Last updated: March 1, 2026
+
+Northbrook Tutoring Inc. ("Northbrook", "we", "us") connects students in Ontario with independent tutors. This policy explains how we handle personal information when you use our website and mobile app. Northbrook Tutoring is a fictional company used as a sample document.
+
+## Information We Collect
+
+When you create an account, we collect your name, email address, phone number and city. If you book a session, we also collect the student's grade level, the subjects you need help with and payment details. Our website uses cookies and similar technologies to remember your login and to understand how visitors use the site.
+
+## How We Use Your Information
+
+We use your information to provide our tutoring services, match students with tutors, process payments, send booking reminders and respond to your questions. We may also use aggregated information to improve our services.
+
+## Consent
+
+By using our website or app, you agree to the collection and use of your information as described in this policy. You can unsubscribe from marketing emails at any time by clicking the link at the bottom of any email.
+
+## Sharing Your Information
+
+We share your information with tutors you book so they can prepare for your session. We use service providers for payment processing and cloud hosting, and they process information on our behalf. We do not sell your personal information. We may disclose information if required by law.
+
+## Data Storage and Retention
+
+Your information is stored on servers located in the United States. We keep your information for as long as necessary to provide our services.
+
+## Security
+
+We take reasonable measures to protect your information, including encryption of data in transit and access controls that limit who can see your account details.
+
+## Children
+
+Our services are often used by students under 18. Accounts for students under 16 must be created by a parent or guardian.
+
+## Your Choices
+
+You can update your account details at any time in your profile settings.
+
+## Changes to This Policy
+
+We may update this policy from time to time. We will post the new version on this page and change the "Last updated" date.
+
+## Contact Us
+
+If you have questions about this policy, please contact us at hello@northbrooktutoring.example.

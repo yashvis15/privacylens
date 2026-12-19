@@ -1,0 +1,12 @@
+You are checking a document against one requirement of Canada's PIPEDA.
+
+Requirement {requirement_id}: {requirement_text}
+
+Law text:
+{law_text}
+
+Document passages:
+{doc_text}
+
+Is the requirement met, partially met or missing in the document? Reply with JSON with the keys
+status ("met", "partially_met" or "missing"), evidence_quote, law_citation, explanation, suggested_fix and confidence (0 to 1).
